@@ -1,0 +1,7 @@
+project_id = "fvfvtcgbpjtohiyprhwt"
+
+[functions.eco-chat]
+verify_jwt = false
+
+[functions.analyze-image]
+verify_jwt = false
